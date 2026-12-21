@@ -1,0 +1,1901 @@
+{
+  "id": "com.javth.nuvio.javlist",
+  "version": "1.0.0",
+  "name": "JAV TH · jav-list",
+  "description": "Nuvio catalog definition for 109 CloudStream providers mirrored from Zixorash/jav-list (builds). Requires a compatible server-side adapter; compiled .cs3 plugins are not executed by Nuvio.",
+  "types": [
+    "movie"
+  ],
+  "idPrefixes": [
+    "javlist:"
+  ],
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "javlist:"
+      ]
+    },
+    {
+      "name": "stream",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "javlist:"
+      ]
+    },
+    {
+      "name": "subtitles",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "javlist:"
+      ]
+    }
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "javlist-18",
+      "name": "18EU",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-3-hina",
+      "name": "3XChina",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-dult-eep-akes",
+      "name": "AdultDeepFakes",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-dult-v-hannels",
+      "name": "AdultTvChannels",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ki",
+      "name": "Aki",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ll-lassic-orn",
+      "name": "AllClassicPorn",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-llpornstream",
+      "name": "Allpornstream",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ude",
+      "name": "AZNude",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ad-v",
+      "name": "BadTv",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-eeg",
+      "name": "Beeg",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-razz",
+      "name": "BrazzPW",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-am-h",
+      "name": "CamWh",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-hatrubate",
+      "name": "Chatrubate",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-loudbate",
+      "name": "Cloudbate",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-oomer",
+      "name": "Coomer",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-os-lay",
+      "name": "CosXPlay",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-umlouder",
+      "name": "Cumlouder",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-irty-hip",
+      "name": "DirtyShip",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-oeda",
+      "name": "Doeda",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ffed-p-ovies",
+      "name": "EffedUpMovies",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ukt",
+      "name": "EFukt",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-e-awg",
+      "name": "ePawg",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-orner",
+      "name": "EPorner",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-rome",
+      "name": "Erome",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ro-hots",
+      "name": "EroThots",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-vooli",
+      "name": "Evooli",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-amily-orn",
+      "name": "FamilyPorn",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ap-oat",
+      "name": "FapGoat",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-apix",
+      "name": "Fapix",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ilm1",
+      "name": "Film1K",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-it-aked-irls",
+      "name": "FitNakedGirls",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ree-orn-ideos",
+      "name": "FreePornVideos",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ree-se-orn",
+      "name": "FreeUsePorn",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ull-orner",
+      "name": "FullPorner",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-yptt",
+      "name": "Fyptt",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-irlsswallowed",
+      "name": "Girlsswallowed",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-anime",
+      "name": "HanimeTV",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-eavy",
+      "name": "HeavyR",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-entai-ity",
+      "name": "HentaiCity",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-entaila",
+      "name": "Hentaila",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-orny69",
+      "name": "Horny69",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ot-eak",
+      "name": "HotLeak",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-nfluencer-hicks",
+      "name": "İnfluencerChicks",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-av-uru",
+      "name": "JavGuru",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-avseen",
+      "name": "Javseen",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-avtiful",
+      "name": "Javtiful",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-alite18",
+      "name": "Kalite18",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-opeda",
+      "name": "Kopeda",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-oreanpornmovie",
+      "name": "Koreanpornmovie",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-oreaye",
+      "name": "Koreaye",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-atest-orn-ideo",
+      "name": "LatestPornVideo",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ive-am-ips",
+      "name": "LiveCamRips",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-aheir",
+      "name": "Maheir",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-angoporn",
+      "name": "Mangoporn",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ax",
+      "name": "Max",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ilf-ut",
+      "name": "MilfNut",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-iss",
+      "name": "MissAV",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-et-ap",
+      "name": "NetFapX",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-oodle-agazine",
+      "name": "NoodleMagazine",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-otmik",
+      "name": "Notmik",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-n-creens",
+      "name": "OnScreens",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ppai-tream",
+      "name": "OppaiStream",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-erfect-irls",
+      "name": "PerfectGirls",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-erver-ija",
+      "name": "PerverZija",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-impbunny",
+      "name": "Pimpbunny",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-inkueiga",
+      "name": "Pinkueiga",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-aven",
+      "name": "PMVHaven",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-orn00",
+      "name": "Porn00",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-orn-at",
+      "name": "PornHat",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-orn-ub",
+      "name": "PornHub",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ornocarioca",
+      "name": "Pornocarioca",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ornslash",
+      "name": "Pornslash",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-orntrex",
+      "name": "Porntrex",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-orn-atch",
+      "name": "PornWatch",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-vip",
+      "name": "Pvip",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-edgifs",
+      "name": "Redgifs",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-oshy-v",
+      "name": "RoshyTv",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ou-ideo",
+      "name": "RouVideo",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ule34video",
+      "name": "Rule34video",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-usporn",
+      "name": "Rusporn",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-exfilm",
+      "name": "Sexfilm",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ex",
+      "name": "SexTB",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-imp-ity",
+      "name": "SimpCity",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-pank-ang",
+      "name": "SpankBang",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-xyprn",
+      "name": "Sxyprn",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-hai-orn",
+      "name": "ThaiPorn",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ubepornclassic",
+      "name": "Tubepornclassic",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-urk-ub",
+      "name": "TurkHub",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-urkifsa-log",
+      "name": "TurkifsaBlog",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-urk-fsalar",
+      "name": "TurkIfsalar",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-urk-orno",
+      "name": "TurkPorno",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-nusual-orn",
+      "name": "UnusualPornX",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ideo-elebs",
+      "name": "VideoCelebs",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-sex",
+      "name": "Vsex",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-atch-entai",
+      "name": "WatchHentai",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-atch-orn",
+      "name": "WatchPorn",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-horeshub",
+      "name": "Whoreshub",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-umaobi",
+      "name": "Wumaobi",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-hina",
+      "name": "XChina",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-hamster",
+      "name": "Xhamster",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ovies-or-ou",
+      "name": "XMoviesForYou",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-algas",
+      "name": "XNalgas",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-paja",
+      "name": "Xpaja",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ares",
+      "name": "XRares",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-x-ideos",
+      "name": "xVideos",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ime",
+      "name": "XXXTime",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-esporn",
+      "name": "Yesporn",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ou-izz",
+      "name": "YouJizz",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    },
+    {
+      "type": "movie",
+      "id": "javlist-ouperv",
+      "name": "Youperv",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ],
+      "pageSize": 20,
+      "showInHome": false
+    }
+  ],
+  "behaviorHints": {
+    "adult": true,
+    "p2pNotSupported": true
+  }
+}
